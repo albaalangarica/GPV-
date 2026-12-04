@@ -19,6 +19,8 @@ Hablar con Alba en español, sin tecnicismos.
 - Excel «Seguimiento parlamentario PP Vasco»: `1xUZ1Q7XDGQCw406Woy1imLppYszBJ9cEjk0__fmP3wU`.
 - Excel → Apps Script (cada 5 min + al editar) → Supabase (proyecto GPV `dnukecumlmfoomqbnkuw`,
   tabla `contenido`) → función `datos` → la app. Si falla, la app lee el CSV de la hoja.
+- La función `datos` solo envía el Radar de los últimos 5 días y el BOPV de los últimos 7
+  (lo que enseña la app), para que cargue rápido. Los Excel y la tabla siguen completos.
 - Escrituras (tareas, descartes, eventos, importantes) van por POST al Apps Script
   (`TASKS_API_URL`) con cola de pendientes que se verifica releyendo.
 - No poner claves de Supabase en la página ni en el repo.
